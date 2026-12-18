@@ -1,0 +1,24 @@
+{
+  "name": "final-exam-aad",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EXVLO/Final-Exam-AAD.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/EXVLO/Final-Exam-AAD/issues"
+  },
+  "homepage": "https://github.com/EXVLO/Final-Exam-AAD#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
