@@ -20,6 +20,6 @@ spec:
           workingDir: /app
           command: ["sh", "-c"]
           args:
-            - npm install express && node -e "const express=require('express'); const app=express(); app.get('/',(req,res)=>res.json({name:'Hello',description:'World',url:req.headers.host})); app.listen(4444,'0.0.0.0')"
+            - npm install express && NODE_PATH=/app/node_modules node -e "const express=require('express'); const app=express(); app.get('/',(req,res)=>res.json({name:'Hello',description:'World',url:req.headers.host})); app.listen(4444,'0.0.0.0')"
           ports:
             - containerPort: 4444
