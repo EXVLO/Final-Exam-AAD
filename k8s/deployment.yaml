@@ -1,0 +1,33 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: myapp
+  labels:
+    app: myapp
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: myapp
+  template:
+    metadata:
+      labels:
+        app: myapp
+    spec:
+      containers:
+        - name: myapp
+          image: node:24-alpine
+          workingDir: /app
+          command: ["node", "-e"]
+          args:
+            - |
+              const express = require('express');
+              const app = express();
+              app.get('/', (req, res) => res.json({
+                name: 'Hello',
+                description: 'World',
+                url: req.headers.host
+              }));
+              app.listen(4444, '0.0.0.0');
+          ports:
+            - containerPort: 4444
