@@ -1,7 +1,8 @@
-const test = require('node:test')
-const assert = require('node:assert/strict')
-const { Sample } = require('./index')
+const test = require('node:test');
+const assert = require('assert/strict');
+const { Sample, server } = require('./index');
 
-test('Sample returns the host as url', () => {
-  assert.equal(Sample('localhost').url, 'localhost')
-})
+test('Sample test',
+     () => assert.equal(Sample("localhost").url,
+                       "localhost"));
+server.close();
